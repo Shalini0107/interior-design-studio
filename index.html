@@ -3,11 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>interior design</title>
+    <meta name="description" content="Interior Studio designs beautiful, functional living rooms, kitchens, bathrooms, wardrobes and more. Explore our projects and gallery, or get in touch to start your dream space.">
+    <title>Interior Studio | Interior Design Services</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="st.css">
 </head>
 <body>
-    <header class = "head">
+    <header class="head">
         <div class="top">
         <div id="stk">Interior Studio</div>
         <nav class="navbar">
@@ -17,36 +19,32 @@
             <a href="#contact">Contact Us</a>
         </nav>
         </div>
-        <div class ="hero">
+        <div class="hero">
             <h1>Enjoy your Dream Space</h1>
             <p>Modern interiors with elegance and comfort</p>         
         </div>
     </header>
-    <section id="home" class="home">
-        <div class="homepage" >
-            
-        </div>
-    </section>
+    <section id="home" class="home"></section>
     <section class="projects">
-        <h1>OUR PROJECTS</h1> 
+        <h2>OUR PROJECTS</h2>
         <div class="projectarea">
             <article>
-                <img src="home.jpg">
+                <img src="home.jpg" alt="Living room with modern furniture and warm lighting" width="300" height="430">
                 <p>Beautiful living room designs<a href="#">Read more...</a></p>
             </article>
 
             <article>
-                <img src="kitchen.jpg">
+                <img src="kitchen.jpg" alt="Modern kitchen with sleek cabinetry and countertops" width="300" height="430" loading="lazy">
                 <p>Modern kitchen interiors<a href="#">Read more...</a></p>
             </article>
 
             <article>
-                <img src="lib.jpg">
+                <img src="lib.jpg" alt="Home library with built-in bookshelves and reading nook" width="300" height="430" loading="lazy">
                 <p>Stylish library spaces<a href="#">Read more...</a></p>
             </article>
 
             <article>
-                <img src="watching.jpg">
+                <img src="watching.jpg" alt="Cozy TV lounge with comfortable seating" width="300" height="430" loading="lazy">
                 <p>Comfortable TV lounge areas<a href="#">Read more...</a></p>
             </article>
         </div>
@@ -55,7 +53,7 @@
     
         <section id="about" class="about">
              <div class="abttext">
-                <h1>ABOUT US </h1>
+                <h2>ABOUT US </h2>
                  <p>Interior Studio is dedicated to creating beautiful and functional spaces. 
                 We combine creativity with modern design trends to deliver interiors 
                 that reflect your personality.</p>
@@ -66,19 +64,13 @@
                 <a href="#">Learn More</a>
 
             </div>
-            <aside class="abtimgs">
-                <img id="img1" src="abt.jpg" alt="1">
-                <img id="img2" src="abt1.jpg" alt="2">
-                <img id="img3" src="abt2.jpg" alt="3">
-                <img id="img4" src="abt3.jpg" alt="4">
-            </aside>
         </section>
 
         <section id="gallery" class="gallery">
-            <h1>OUR GALLERY</h1>
+            <h2>OUR GALLERY</h2>
             <div class="gallery-container"> 
                 <article class="image">
-                <img src="kidsbedroom.jpg">
+                <img src="kidsbedroom.jpg" alt="Contemporary kids bedroom with bunk bed and study table" width="400" height="250" loading="lazy">
                 <p>Style: Contemporary
                           Room Dimension: 14x12 feet
                           Furniture Highlights:
@@ -92,7 +84,7 @@
                             
                 </article>
                 <article class="image">
-                    <img src="wardod.jpg">
+                    <img src="wardod.jpg" alt="Green and cream 3-door swing wardrobe in suede finish" width="400" height="250" loading="lazy">
                     <p>Type: Swing Wardrobe
 
                         Door: 3-door
@@ -108,8 +100,7 @@
                         </p>
                 </article>
                 <article class="image">
-                    <img src="bathroom.jpg">
-                    
+                    <img src="bathroom.jpg" alt="Contemporary bathroom with turquoise blue tiles and matte finish cabinet" width="400" height="250" loading="lazy">
                     <p>Room Dimension: 8x10 feet
 
                             Style: Contemporary
@@ -120,12 +111,10 @@
 
                             Shutter finish: Membrane with matte finish
 
-                            Mirror: Rectangle
-                
+                            Mirror: Rectangle</p>
                 </article>
                  <article class="image">
-                    <img src="kit.jpg">
-                    
+                    <img src="kit.jpg" alt="Contemporary kitchen with turquoise blue tiles and matte finish shutters" width="400" height="250" loading="lazy">
                     <p>Room Dimension: 8x10 feet
 
                             Style: Contemporary
@@ -134,25 +123,29 @@
 
                             Vanity Storage: Drawer and Cabinet Unit
 
-                            Shutter finish: Membrane with matte finish.
-
-                
+                            Shutter finish: Membrane with matte finish.</p>
                 </article>
-
+            </div>
         </section>
         <section id="contact" class="contact">
-             <h1>Contact Us</h1>
+             <h2>Contact Us</h2>
                 <form class="contact-form">
-                    <input type="text" placeholder="Your Name" required>
-                    <input type="email" placeholder="Your Email" required>
-                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <label for="contact-name" class="sr-only">Your Name</label>
+                    <input id="contact-name" type="text" placeholder="Your Name" required>
+
+                    <label for="contact-email" class="sr-only">Your Email</label>
+                    <input id="contact-email" type="email" placeholder="Your Email" required>
+
+                    <label for="contact-message" class="sr-only">Your Message</label>
+                    <textarea id="contact-message" placeholder="Your Message" rows="5" required></textarea>
+
                     <button type="submit">Send Message</button>
                 </form>
         </section>
         <section id="footer">
         <footer>
             <p>&copy;Interior Studio | Designed by SHALINI</p><br>
-            <p>LinkedIn | Instagram | www.interior studio.com</p>
+            <p>LinkedIn | Instagram | www.interiorstudio.com</p>
         </footer>
         </section>  
     
